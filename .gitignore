@@ -1,0 +1,44 @@
+# ROS 2 Build Artifacts
+build/
+install/
+log/
+*.pyc
+__pycache__/
+
+# Colcon artifacts inside src (if accidentally built there)
+**/build/
+**/install/
+**/log/
+
+# C++ Build artifacts
+*.o
+*.a
+*.so
+*.so.*
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Gazebo cache
+~/.gazebo/
+**/.gazebo/
+
+# ROS logs
+~/.ros/
+**/.ros/
+
+# Map files (large binary — regenerate with SLAM)
+*.pgm
+*.yaml
+!config/**/*.yaml
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
